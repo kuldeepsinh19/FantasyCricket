@@ -20,11 +20,11 @@ function toss() {
     if (tossing === 0) {
       document.getElementById(
         "tossWinnerName"
-      ).innerHTML = `Team ${team1} won the toss and choosed to bat `;
+      ).innerHTML = `Team ${team1} won the toss and chose to bat `;
     } else {
       document.getElementById(
         "tossWinnerName"
-      ).innerHTML = `Team ${team2} won the toss and choosed to bat  `;
+      ).innerHTML = `Team ${team2} won the toss and chose to bat  `;
     }
   }
 
@@ -457,7 +457,7 @@ function captain({ name, leadership, teamArray }) {
   }
 
   player.leader = leadership;
-  alert(`You choosed ${player.name} as a ${leadership} `);
+  alert(`You chose ${player.name} as a ${leadership} `);
 }
 function previousTeamElementsHide() {
   document.getElementById("nextTeamBtn").style.display = "none";
