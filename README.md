@@ -14,3 +14,13 @@ The page enforces these while you pick:
 - a budget of 100 credits; every player has a credit value
 - no player picked twice
 - a captain and a vice-captain must be chosen before moving on to the second team
+
+## Run it
+
+No build step or dependencies. Open `index.html` in a browser, or serve the folder:
+
+```bash
+npx serve .
+```
+
+`index.js` holds all the logic and the player list (`playersData`), and `style.css` the styles.
