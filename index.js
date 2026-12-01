@@ -9,10 +9,10 @@ function toss() {
   let team2 = document.getElementById("team2").value.trim();
 
   if (team1.length === 0 || team2.length === 0) {
-    alert("fill the team names please");
+    alert("Please enter both team names.");
     return;
   } else if (team1 === team2) {
-    alert("both team name can't be same");
+    alert("The two team names must be different.");
     return;
   } else {
     let tossing = Math.floor(Math.random() * 2);
