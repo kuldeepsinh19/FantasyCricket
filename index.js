@@ -16,7 +16,6 @@ function toss() {
     return;
   } else {
     let tossing = Math.floor(Math.random() * 2);
-    console.log(tossing);
     if (tossing === 0) {
       document.getElementById(
         "tossWinnerName"
@@ -362,7 +361,6 @@ function getPlayer(name, teamArray) {
       break;
   }
 
-  console.log(totalCredit + "is total creadit");
 }
 
 function removePlayer(name, teamArray) {
@@ -390,12 +388,10 @@ function removePlayer(name, teamArray) {
       summary(teamArray);
   }
 
-  console.log(totalCredit + "is total creadit");
 }
 
 function summary(teamChoose) {
   document.getElementById("teamSummary").innerHTML = " ";
-  console.log(teamChoose);
   teamChoose.forEach((p) => {
     document.getElementById(
       "teamSummary"
