@@ -323,11 +323,11 @@ function addPlayer({ name, role, credit, teamArray }) {
   let playerCountLimit = teamArray.filter((p) => p.playingRole === role);
 
   if (role === "Wicketkeeper" && playerCountLimit.length >= 1) {
-    alert("Only one wk allowed to add");
+    alert("Only one wicketkeeper is allowed.");
   } else if (playerCountLimit.length >= 5) {
-    alert("you are adding more than five" + " " + role);
+    alert(`You can't pick more than five players in the ${role} role.`);
   } else if (totalCredit + credit > 100) {
-    alert("You have no enough credits left !");
+    alert("Not enough credits left.");
     return;
   } else {
     getPlayer(name, teamArray);
