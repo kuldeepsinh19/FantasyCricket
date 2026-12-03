@@ -305,13 +305,13 @@ function showPlayers(type, team, teamArray) {
     const playerDetails = document.createElement("p");
     playerDetails.innerHTML = `${p.name} [${p.credit}] 
     
-    <button id="${p.name}" class = "addPlayer" onclick="addPlayer({
+    <button class = "addPlayer" onclick="addPlayer({
       name : '${p.name}',
       role:  '${p.playingRole}',
       credit: ${p.credit},
       teamArray: ${teamArray}
       })" >+</button> 
-    <button id="${p.name}" class = "removePlayer" onclick="removePlayer
+    <button class = "removePlayer" onclick="removePlayer
     ('${p.name}' , ${teamArray})">-</button> `;
     newTeam.appendChild(playerType);
     playerType.appendChild(playerDetails);
@@ -397,12 +397,12 @@ function summary(teamChoose) {
       "teamSummary"
     ).innerHTML += `<div class="playerSum">
     ${p.name}  ${p.credit}       [${p.playingRole}] 
-     <button id="${p.name}" class = "chooseCap" onclick= "captain({
+     <button class = "chooseCap" onclick= "captain({
       name: '${p.name}',
       leadership: '[C]',
       teamArray:${currentTeam} })">C</button>
 
-    <button id="${p.name}" class = "chooseViceCap" onclick= "captain({
+    <button class = "chooseViceCap" onclick= "captain({
       name: '${p.name}',
       leadership: '[VC]',
       teamArray: ${currentTeam} })" >VC</button>
