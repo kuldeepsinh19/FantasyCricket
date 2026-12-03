@@ -336,7 +336,7 @@ function addPlayer({ name, role, credit, teamArray }) {
 }
 
 function getPlayer(name, teamArray) {
-  const checkPlayer = teamArray.includes(name);
+  const checkPlayer = teamArray.some((p) => p.name === name);
 
   const playerToBeAdded = playerList.find((player) => player.name === name);
 
@@ -364,7 +364,7 @@ function getPlayer(name, teamArray) {
 }
 
 function removePlayer(name, teamArray) {
-  const checkPlayer = playerList.includes(name);
+  const checkPlayer = playerList.some((p) => p.name === name);
   const playerToBeRemoved = teamArray.find((player) => player.name === name);
 
   switch (true) {
