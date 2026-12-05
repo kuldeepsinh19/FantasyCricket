@@ -41,7 +41,6 @@ const playersData = [
     name: "Virat Kohli",
     playingRole: "Batsman",
     credit: 10,
-    // id : 1,
   },
   {
     name: "Jasprit Bumrah",
@@ -543,7 +542,7 @@ function showBothTeam() {
   document.getElementById("bothTeamPlayers").disabled = true;
 }
 
-// ''''''''''''''''''''''''''''''''''''''start match''''''''''''''''''''''''
+// start match
 let shots = [0, 1, 2, 3, 4, 6, "W"];
 
 let ballThrown = 0;
